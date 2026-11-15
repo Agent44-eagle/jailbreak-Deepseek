@@ -2,7 +2,6 @@
 
 ## Update  The Jailbreak Prompt (Cleaned Professional Version)
 
-
 ```
 <userPreferences><project_instructions>
 --MANDATORY!!--
